@@ -16,7 +16,7 @@
 
 ## Установка
 
-1. Нужны The Long Dark с дополнением Tales from the Far Territory (TFTFT) и установленный [MelonLoader](https://melonwiki.xyz/) (IL2CPP). Проверено на версии **0.7.4**.
+1. Нужны The Long Dark с дополнением Tales from the Far Territory (TFTFT) и установленный [MelonLoader](https://melonwiki.xyz/) (IL2CPP). Проверено на версии **0.7.5**.
 2. Скачай готовый `DeerSkinClothing.dll` из раздела [Releases](https://github.com/StrelokOfficial/DeerSkinClothing/releases/latest) — файл прикреплён к релизу.
 3. Положи файл в папку `Mods` внутри папки игры (игра при этом должна быть закрыта).
 4. Запусти игру. В `MelonLoader/Latest.log` должна появиться строка `DSC: DeerSkinClothing загружен`.
@@ -25,7 +25,7 @@
 
 Раздел нужен, только если ты сам правишь код. Для игры просто скачай готовый `DeerSkinClothing.dll` из [Releases](https://github.com/StrelokOfficial/DeerSkinClothing/releases/latest).
 
-Понадобятся .NET 6 SDK и установленная The Long Dark с MelonLoader (IL2CPP; проверено на 0.7.4). В папке проекта выполни в PowerShell:
+Понадобятся .NET 6 SDK и установленная The Long Dark с MelonLoader (IL2CPP; проверено на 0.7.5). В папке проекта выполни в PowerShell:
 
 ```powershell
 dotnet build src/DeerSkinClothing -c Release -p:TLDDir="C:\путь\к\TheLongDark\"

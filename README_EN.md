@@ -16,7 +16,7 @@ A mod for **The Long Dark** (MelonLoader, IL2CPP) that finishes three unfinished
 
 ## Installation
 
-1. Requires The Long Dark with the Tales from the Far Territory (TFTFT) expansion and [MelonLoader](https://melonwiki.xyz/) (IL2CPP) installed for the game. Tested on version **0.7.4**.
+1. Requires The Long Dark with the Tales from the Far Territory (TFTFT) expansion and [MelonLoader](https://melonwiki.xyz/) (IL2CPP) installed for the game. Tested on version **0.7.5**.
 2. Download the ready-made `DeerSkinClothing.dll` from [Releases](https://github.com/StrelokOfficial/DeerSkinClothing/releases/latest) — the file is attached to the release.
 3. Put the file into the `Mods` folder inside the game folder (the game must be closed).
 4. Launch the game. `MelonLoader/Latest.log` should contain the mod's startup line: `DSC: DeerSkinClothing загружен` (the log message is in Russian).
@@ -25,7 +25,7 @@ A mod for **The Long Dark** (MelonLoader, IL2CPP) that finishes three unfinished
 
 This section is only needed if you modify the code yourself. To play, just download the ready-made `DeerSkinClothing.dll` from [Releases](https://github.com/StrelokOfficial/DeerSkinClothing/releases/latest).
 
-You will need the .NET 6 SDK and The Long Dark installed with MelonLoader (IL2CPP; tested on 0.7.4). In the project folder, run in PowerShell:
+You will need the .NET 6 SDK and The Long Dark installed with MelonLoader (IL2CPP; tested on 0.7.5). In the project folder, run in PowerShell:
 
 ```powershell
 dotnet build src/DeerSkinClothing -c Release -p:TLDDir="C:\path\to\TheLongDark\"
