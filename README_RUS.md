@@ -2,9 +2,9 @@
 
 **Русский** | [English](README_EN.md)
 
-> **Автообновление:** этот мод умеет сам обновляться через плагин [STRELOKmodsAutoUpdater](https://github.com/StrelokOfficial/STRELOKmodsAutoUpdater). Плагин один раз кладут в папку `Plugins` (не `Mods`): при каждом запуске игры он проверяет свежие GitHub-релизы модов STRELOK и заменяет установленную dll новой, сохраняя старую версию в бэкап. Установка и подробности — в README плагина.
-
 Мод для **The Long Dark** (MelonLoader, IL2CPP): достраивает три недоделанных предмета из оленьей кожи из дополнения Tales from the Far Territory (TFTFT) — жилет, шапку и рукавицы. Автор — STRELOK.
+
+> **Автообновление:** этот мод умеет сам обновляться через плагин [STRELOKmodsAutoUpdater](https://github.com/StrelokOfficial/STRELOKmodsAutoUpdater). Плагин один раз кладут в папку `Plugins` (не `Mods`): при каждом запуске игры он проверяет свежие GitHub-релизы модов STRELOK и заменяет установленную dll новой, сохраняя старую версию в бэкап. Установка и подробности — в README плагина.
 
 ## Что умеет
 
